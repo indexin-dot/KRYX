@@ -2,3 +2,49 @@
 
 .project-switch{font-size:14px;color:#eaf5f8;padding:12px 14px;border:1px solid #24404e;background:#0d1922;border-radius:8px;margin-bottom:12px}.compact-label{margin:28px 0 8px}.project-nav{font-size:12px;padding:10px 12px}.primary-project{color:var(--cyan);background:#10222c}.project-link{display:block;color:var(--text);transition:border-color .15s,transform .15s}.project-link:hover{border-color:var(--cyan);transform:translateY(-2px)}.featured-project{border-color:#176078;background:linear-gradient(145deg,#10202a,#0d131b 70%)}.mini-progress{height:5px;background:#1a2934;border-radius:10px;overflow:hidden;margin:18px 0 10px}.mini-progress span{display:block;height:100%;background:var(--cyan);border-radius:10px}.project-foot{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:var(--muted)}.project-foot strong{color:var(--cyan)}.repo-line{display:block;color:#607581;font-size:10px;margin-top:12px}.four{grid-template-columns:repeat(4,minmax(0,1fr))}.project-meta{display:flex;gap:20px;align-items:center;color:var(--muted);font-size:12px}.next-list{border-top:1px solid var(--line)}.next-item{display:flex;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line)}.next-item>b{display:grid;place-items:center;flex:0 0 28px;height:28px;border:1px solid #2b4654;border-radius:50%;color:var(--cyan);font-size:12px}.next-item strong{font-size:13px}.next-item p{font-size:11px;color:var(--muted);line-height:1.55;margin:5px 0}.next-item small,.roadmap-row small{font-size:10px;color:#72838d}.filter-legend{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}.status{display:inline-block;font-size:10px;padding:5px 8px;border-radius:5px;white-space:nowrap;border:1px solid transparent}.status.done{color:#7ed7b2;background:#10251f;border-color:#1d4838}.status.progress{color:#67d8ef;background:#102630;border-color:#1b5261}.status.ready{color:#a7c7ff;background:#172238;border-color:#2d466b}.status.review{color:#e6c77b;background:#2b2517;border-color:#514321}.status.backlog{color:#aab6bd;background:#182027;border-color:#2a3943}.status.blocked{color:#ff9292;background:#301b20;border-color:#65313b}.roadmap-table{border:1px solid var(--line);border-radius:10px;overflow:hidden}.roadmap-head,.roadmap-row{display:grid;grid-template-columns:130px minmax(0,1fr) 230px;gap:18px;padding:14px 16px}.roadmap-head{background:#101923;color:#70818b;font-size:9px;letter-spacing:1.3px}.roadmap-row{border-top:1px solid var(--line);align-items:start}.roadmap-row>div:first-child strong{display:block;font-size:11px;color:var(--cyan)}.roadmap-row>div:first-child small{display:block;margin-top:5px}.roadmap-row>div:nth-child(2)>strong{font-size:12px}.roadmap-row p{font-size:11px;color:var(--muted);line-height:1.55;margin:6px 0}.roadmap-row details{font-size:10px;color:#aab7bf;margin:7px 0}.roadmap-row summary{cursor:pointer;color:var(--cyan)}.roadmap-row>div:last-child{display:flex;flex-direction:column;align-items:flex-start;gap:7px}.task-editor{display:grid;grid-template-columns:1fr;gap:6px;width:100%;margin-top:8px}.task-editor select,.task-editor input{width:100%;background:#080e14;color:#dce7ec;border:1px solid #2a3a45;border-radius:6px;padding:8px;font-size:10px}.task-editor button{padding:8px;font-size:10px}.task-editor small{color:var(--cyan)}.evidence{color:#8edfc5!important}.doc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.doc-card{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:16px}.doc-card summary{cursor:pointer;display:grid;gap:8px}.doc-type{color:var(--cyan);font-size:9px;letter-spacing:1px;text-transform:uppercase}.doc-card summary strong{font-size:13px}.doc-card summary small{color:var(--muted);font-size:10px}.doc-card pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;color:#aebdc5;font:11px/1.65 ui-monospace,monospace;border-top:1px solid var(--line);padding-top:12px;margin-top:14px}
 @media(max-width:950px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}.roadmap-head,.roadmap-row{grid-template-columns:95px minmax(0,1fr) 180px;gap:10px}}@media(max-width:650px){.four,.doc-grid{grid-template-columns:1fr}.roadmap-head{display:none}.roadmap-row{grid-template-columns:1fr;gap:8px}.roadmap-row>div:last-child{max-width:100%}.project-meta{flex-direction:column;align-items:flex-start;gap:8px}}
+
+
+/* KRYX TECH — light workspace theme */
+:root{color-scheme:light;--bg:#f4f7fa;--panel:#ffffff;--panel2:#edf2f6;--line:#dce4eb;--cyan:#009fc2;--text:#17232d;--muted:#647482}
+body{background:var(--bg);color:var(--text)}
+a{color:#008eaf}
+.login-shell{background:radial-gradient(ellipse at 50% 35%,#e1f4f8 0%,#f4f7fa 62%)}
+.login-card{background:#fff;border-color:#dce6ec;box-shadow:0 24px 70px #26374618}
+.login-card label{color:#526371}
+.login-card input{background:#f8fafc;border-color:#cbd7df;color:#17232d}
+.login-card input:focus{border-color:#009fc2}
+.tiny{color:#84929c!important}
+.sidebar{background:#fff;border-right-color:var(--line)}
+.nav-label{color:#84929c}
+.nav{color:#536472}
+.nav.active,.nav:hover{background:#e8f6f9;color:#007f9e}
+.sidebar-foot{color:#87949e}
+.ghost{color:#536472;border-color:#cbd7df}
+.stat,.project-card,.doc-card{background:#fff;border-color:var(--line);box-shadow:0 2px 8px #24374608}
+.stat span,.stat small,.project-card p,.task-row,.activity-row p,.activity-row small,.roadmap-row p,.doc-card pre{color:var(--muted)}
+.project-status{color:#66818d}
+.featured-project{border-color:#a9dce6;background:linear-gradient(145deg,#f0fbfd,#fff 72%)}
+.mini-progress{background:#e6edf2}
+.project-foot{color:var(--muted)}
+.repo-line{color:#73838e}
+.task-list,.task-row,.activity-row,.main footer,.next-list,.next-item,.roadmap-row{border-color:var(--line)}
+.task-row strong,.activity-row strong,.next-item strong,.roadmap-row>div:nth-child(2)>strong{color:var(--text)}
+.next-item>b{border-color:#b9dce4}
+.next-item small,.roadmap-row small{color:#71818c}
+.status.done{color:#18744f;background:#e8f6ef;border-color:#b9e3ce}
+.status.progress{color:#087d98;background:#e7f6fa;border-color:#b9e4ed}
+.status.ready{color:#315f9c;background:#edf3fc;border-color:#cad9f0}
+.status.review{color:#87651c;background:#fbf5e5;border-color:#ead9a9}
+.status.backlog{color:#596975;background:#f0f3f5;border-color:#d9e0e5}
+.status.blocked{color:#a63d49;background:#fff0f1;border-color:#f0c5ca}
+.roadmap-table{border-color:var(--line)}
+.roadmap-head{background:#edf2f6;color:#687985}
+.task-editor select,.task-editor input{background:#fff;color:#24323d;border-color:#cbd7df}
+.doc-card pre{border-color:var(--line)}
+.project-switch{color:#24323d;border-color:#d1e2e8;background:#f0f8fa}
+.primary-project{color:#007f9e;background:#e8f6f9}
+.project-link:hover{border-color:#009fc2}
+button{background:#00a6c8;color:#fff}
+button:disabled{opacity:.6}
+.error{color:#b42332}
+.main footer{color:#7d8b95}
