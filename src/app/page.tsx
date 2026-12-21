@@ -5,7 +5,7 @@ export default async function Home(){
  await requireAuth();const sql=db();
  const [projects,tasks,activity]=await Promise.all([
   sql`SELECT id,name,description,repo_url,active FROM projects ORDER BY CASE WHEN id='indexin' THEN 0 WHEN id='prj_799e5291' THEN 1 ELSE 2 END,name`,
-  sql`SELECT project_id,status,COUNT(*)::int AS count FROM tasks GROUP BY project_id,status`,
+  sql`SELECT project_id,status,COUNT(*)::int AS count FROM tasks WHERE id NOT LIKE 'IX-%' GROUP BY project_id,status`,
   sql`SELECT a.message,a.details,a.created_at,p.name AS project_name FROM activity a LEFT JOIN projects p ON p.id=a.project_id ORDER BY a.created_at DESC LIMIT 12`
  ]);
  const all=tasks as any[];const total=all.reduce((n,t)=>n+t.count,0),done=all.filter(t=>t.status==="DONE").reduce((n,t)=>n+t.count,0);
