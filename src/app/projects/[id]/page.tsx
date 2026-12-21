@@ -10,7 +10,7 @@ export default async function ProjectPage({params}:{params:Promise<{id:string}>}
  await requireAuth(); const {id}=await params; const sql=db();
  const [projects,tasks,docs,activity]=await Promise.all([
   sql`SELECT id,name,description,repo_url,active FROM projects WHERE id=${id} LIMIT 1`,
-  sql`SELECT id,title,description,priority,status,acceptance,evidence,dependencies,updated_at FROM tasks WHERE project_id=${id} ORDER BY CASE priority WHEN 'P0' THEN 0 WHEN 'P1' THEN 1 WHEN 'P2' THEN 2 ELSE 3 END, id`,
+  sql`SELECT id,title,description,priority,status,acceptance,evidence,dependencies,updated_at FROM tasks WHERE project_id=${id} AND id NOT LIKE 'IX-%' ORDER BY CASE priority WHEN 'P0' THEN 0 WHEN 'P1' THEN 1 WHEN 'P2' THEN 2 ELSE 3 END, id`,
   sql`SELECT id,type,title,content,version,updated_at FROM documents WHERE project_id=${id} ORDER BY type,title`,
   sql`SELECT kind,message,details,created_at FROM activity WHERE project_id=${id} ORDER BY created_at DESC LIMIT 30`
  ]);
